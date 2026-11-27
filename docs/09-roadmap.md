@@ -1,49 +1,49 @@
-# Roadmap: ten years, five phases
+# Roadmap: ten years, in phases
 
-Each phase ends with a **gate**: things that must be true before we spend money on the next phase. If we miss a gate, we fix the phase we're in.
+Each phase ends with a **gate**: what must be true before we spend money on the next phase.
 
 | Phase | When | Goal | Product | Gate to pass |
 |---|---|---|---|---|
-| **0. Prove the pain** | Dec 2026 – Feb 2027 | Confirm buyers care; working MVP | Recorder SDKs, Ledger, verifier, evidence links | 10 active design partners · 3 paying · 1 outside party has verified evidence |
-| **1. Default for AI vendors** | Mar – Dec 2027 | Become the standard black box for AI startups | MCP gateway, Replay, customer portal, Team and Business plans, EU AI Act pack, SOC 2 Type I | $600K ARR · 45 paying · seed raised |
-| **2. The network** | 2028 | Buyers, auditors and insurers rely on our records | Console, procurement clause, Verification API, Enterprise plan (write-once retention, legal hold, eDiscovery), SOC 2 Type II | $4M ARR · 60 relying parties · first lower-premium program with an insurer live |
-| **3. Receipts and disputes** | 2029 | Become the evidence *between* companies | Receipts between companies, dispute packs for agent purchases (AP2, Verifiable Intent and card-network integrations), benchmarks | $14M ARR · 400 relying parties · Series A |
-| **4. Physical machines** | 2030 | Extend the black box to robots, drones and vehicles | Factstone for Robots (ROS 2, hardware-rooted signing), fleet pilots, Score; decide on *Cover* (our own insurance program) | $38M ARR · first robot maker in production · Series B |
-| **5. The standard** | 2031 – 2036 | The trust layer of the machine economy | A certification mark ("Factstone-recorded"), ratings, insurance at scale, regulators worldwide accepting our records | $85M ARR (2031), on a path to $1B |
+| **0. Prove it by hand** | Dec 2026 – Feb 2027 | Show we can deliver projects on budget | Video-to-scope-and-price (AI plus us), manual project management, stage payments through a partner | 15+ projects completed or underway · 90%+ on budget · NPS 60+ · 25 vetted pros |
+| **1. Own city #1** | Mar – Dec 2027 | A real product and positive unit economics in one city | iPhone scan, design options, Price Guarantee, Pro app, project manager agent, photo verification | 400 projects in the year · contribution turning positive · seed raised |
+| **2. Three cities** | 2028 | Prove the playbook works elsewhere | Pro Plus, financing partners, Homewright Record v1, coordinator tools | Cities #2 and #3 match city #1's numbers within 6 months |
+| **3. Ten cities, bigger jobs** | 2029 | Grow the bigger, higher-value projects | Kitchens and basements; fully managed projects as the licensed contractor in core states; materials purchasing | $22M revenue · Series A raised |
+| **4. The home's operating system** | 2030 | Keep every homeowner for life | Maintenance plans, insurance-repair programs, landlords and property managers, pre-sale packages with brokerages | 25 cities · 35,000 projects |
+| **5. The default** | 2031 – 2036 | "Homewright it" means *get it done right* | 50+ cities, new construction (backyard units), other countries | $165M revenue in 2031, on a path to $1B+ |
 
 ## 2027, quarter by quarter
 
-**Q1: build and launch**
-- MVP (see [Product](04-product-and-technology.md)); open-source launch in February.
-- 10 design partners; the first 3 paying.
-- Start the pre-seed raise.
+**Q1: prove it**
+- Run projects by hand ([First 90 days](10-first-90-days.md)).
+- Ship the web version of video-to-scope.
+- Raise the pre-seed.
 
-**Q2: make it the easy default**
-- MCP gateway generally available; Replay; Team plan with self-serve billing.
-- 10+ framework integrations; a quickstart that takes under 10 minutes.
-- Close the pre-seed ($2.5M). Hire founding engineers #1 and #2.
+**Q2: the real product**
+- iPhone scan, design options and the Pro app.
+- Payments by stage through a licensed partner.
+- Hire the Head of Field Operations and two engineers.
 
-**Q3: sell up-market**
-- Business plan: single sign-on, bring-your-own-key, customer portal v2, an EU data region.
-- **EU AI Act compliance pack** (Arts. 12, 19, 26), ahead of the December 2027 deadline.
-- SOC 2 Type I. Hire a developer advocate and a security and compliance engineer.
+**Q3: trust at scale**
+- The Price Guarantee in writing, for bathrooms and small jobs.
+- The project manager agent handles most coordination.
+- Photo checklists for every stage.
+- The first content push and the first partners.
 
-**Q4: seed the network**
-- Console beta for relying parties; the procurement clause; the first auditor mapping.
-- An Enterprise pilot (write-once retention, legal hold).
-- A letter of intent for a data partnership with an insurer.
-- Raise the seed ($8M) and hire the founding sales lead.
+**Q4: unit economics**
+- Fewer inspections for proven pros.
+- Referral program.
+- Raise the seed and pick cities #2 and #3.
 
-## 2028 to 2031
+## Beyond 2027
 
-- **2028:** Enterprise plan generally available; SOC 2 Type II and ISO 27001; Verification API; a lower-premium program with an insurer; the first regulated financial-services customers; US and EU data regions; 28 people.
-- **2029:** Receipts generally available; dispute packs with a chargeback or payments partner; risk benchmarks; robot pilots with 2–3 manufacturers; Series A; 70 people.
-- **2030:** Factstone for Robots generally available; drone and vehicle pilots; Score; a decision on *Cover* (partner programs, or our own insurance agency); Series B; 150 people.
-- **2031:** "Factstone-recorded" shows up in procurement checklists, insurance applications and regulator guidance; 280 people; $85M ARR.
+- **2028:** cities #2 and #3; Pro Plus; financing partners; Homewright Record v1; 3,000 projects; 40 people.
+- **2029:** 10 cities; kitchens and basements; licensed-contractor model in core states; materials; Series A; 12,000 projects.
+- **2030:** 25 cities; maintenance plans; insurance and property-manager programs; Series B; 35,000 projects.
+- **2031:** 50 cities; 80,000 projects; $1.48B of projects; close to break-even.
 
 ## Ten years out (2036)
 
-- Most business AI agents, and a large share of commercial robots, record to Factstone or to the open format we lead.
-- Insurers price the risk of autonomous machines with Factstone data, and some coverage requires it.
-- Disputes about what a machine did get settled in minutes by verifying a bundle, not in months of arguing over logs.
-- Factstone is a public company, or on the way there, with over $1B in annual revenue.
+- Homewright is the most trusted name in getting home projects done, across the US and in other countries.
+- Every home we touch has a Homewright Record. Buyers ask for it, and insurers price with it.
+- The best tradespeople in every city run their business on Homewright Pro.
+- Homewright is a public company, or on the way there, with over $1B in annual revenue.

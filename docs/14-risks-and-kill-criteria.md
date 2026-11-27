@@ -4,18 +4,18 @@
 
 | # | Risk | Likelihood | Impact | What we do about it | Early warning |
 |---|---|:-:|:-:|---|---|
-| 1 | A big platform (observability, cloud, Microsoft) bundles "tamper-evident logs" | High | High | Neutrality, receipts between companies, the relying-party network; integrate rather than fight; move fast | A bundled feature beats us in a deal |
-| 2 | Agents in production grow slower than expected | Medium | High | Sell to today's pain (security reviews, incidents), not tomorrow's rules; keep spending low | Design partners' action volumes flat for 2+ months |
-| 3 | Buyers see it as "nice to have," not "must have" | Medium | High | Tie the product to deals closed and incidents resolved; spread the procurement clause; push the questionnaire as a standard | Interviews show evidence rarely comes up in reviews |
-| 4 | Security breach or failure in key management | Low | Fatal | Encryption before data reaches us, customer-held keys, hash-only mode, SOC 2 in year one, outside penetration tests, a security engineer as hire #4 | Any incident, near-miss or audit finding |
-| 5 | Operators don't *want* records that could be used against them | Medium | Medium | Present evidence as protection (the body-camera lesson); retention controls and legal hold; hash-only mode | Prospects ask to switch recording off for "sensitive" flows |
-| 6 | Open-source competitors turn the core into a commodity | High | Medium | Open-source our own core first; win on operations, compliance, the Console and the network | Other projects get more adoption than our SDKs |
-| 7 | Standards split into several incompatible formats | Medium | Medium | Support several formats; push for convergence in IETF and OpenTelemetry; publish converters | Major platforms announce rival formats |
-| 8 | Regulation is delayed or weakened (EU AI Act dates move again, for example) | Medium | Low–Medium | Treat regulation as a bonus, not the main reason to buy | New delays announced |
-| 9 | Founders are new to enterprise sales and insurance | High | Medium | Advisors; an experienced sales hire after the seed; learn from design partners | Long sales cycles, stalled pilots |
-| 10 | Fundraising gets harder | Medium | Medium | Revenue early; low spending; 18+ months of runway after each round | Peers struggling to raise |
-| 11 | Insurers don't adopt our data | Medium | Medium | Start with partners who need the data (insurers and agencies focused on AI); build pilots around real claims | No lower-premium program by the end of 2028 |
-| 12 | Founders fall out | Low–Medium | High | A founder agreement, clear roles, a weekly one-on-one, an outside coach or advisor | Disagreements that keep coming back unresolved |
+| 1 | Bad work or a bad pro damages trust | Medium | High | Vetting, probation, stage-by-stage photo checks, spot inspections, the guarantee reserve, insurance, fast removal of bad pros | Rework rate over 5%; bad reviews |
+| 2 | Winning homeowners costs too much | High | High | Content, referrals, partners, repeat projects; tight ad budgets; expand only when a city's numbers work | Cost per project not falling quarter over quarter |
+| 3 | Homeowners and pros go around us after the first job | High | Medium | Value for both: guarantees and payment protection for homeowners; free tools, fast pay, no lead fees and ranking for pros; repeat jobs with the same pro stay easy | Repeat rate low while the same pros keep working in the same neighborhoods |
+| 4 | Estimates are wrong and the guarantee loses money | Medium | High | Start with predictable projects; human review early; guarantee only proven categories; hidden-condition rules explained up front | Variance over ±10% |
+| 5 | Licensing, contract or payment rules vary by state | High | Medium | Homeowners contract directly with licensed pros; licensed payment partners; a lawyer in every launch state; our own licenses later | Regulator questions; a partner pulls out |
+| 6 | Pros are treated like employees (worker classification) | Medium | High | Pros are independent licensed businesses that contract with homeowners and set their own prices and methods; get legal advice (California's test is strict) | Pros relying on us for all their work, or us directing how they do it |
+| 7 | Not enough good pros in a city | Medium | High | Supply-first launches; referral bonuses; trade-school and union partnerships | Jobs waiting over 2 weeks for a pro |
+| 8 | Housing slowdown (spending flat through 2027) | High | Medium | Win share rather than ride growth; focus on must-do projects (repairs, aging-in-place, insurance-driven) | Lower scan-to-project conversion |
+| 9 | Angi, Thumbtack or a managed-renovation company copies us | Medium | Medium | Speed, density, the cost-data and pro-record moats; the Pro side | Copycat guarantees in our cities |
+| 10 | Founders lack construction experience | High | Medium | Head of Field Ops as hire #1; trade advisors; founders run jobs in the first 90 days | Repeated basic scoping mistakes |
+| 11 | Safety or privacy incident in a home | Low | High | Background checks, ID, logged visits, privacy rules for home video, a human on call | Any incident |
+| 12 | Fundraising gets harder | Medium | Medium | Real projects and revenue early; 18+ months of runway after each round | Peers struggling to raise |
 
 ## Kill and pivot criteria
 
@@ -23,13 +23,13 @@ We write these down now so we can't fool ourselves later.
 
 | Checkpoint | If this is true… | …we do this |
 |---|---|---|
-| **Day 90 (28 Feb 2027)** | Fewer than 3 paying, no outside party has verified anything, and interviews show evidence doesn't come up in security reviews | Pivot within the trust idea (options below), or stop |
-| **Month 9 (Sept 2027)** | Fewer than 20 paying, or existing customers spending less over time (net revenue retention below 100%) | Rethink who we sell to first: regulated companies, or merchants dealing with agent purchases |
-| **Month 18 (June 2028)** | Under $2M ARR, and no insurer, auditor or large buyer accepts our records | Accept a smaller business (compliance recordkeeping for agents) and run it efficiently, or look for a buyer for the company |
+| **Day 90 (28 Feb 2027)** | Fewer than 8 projects, under 80% on budget, or homeowner NPS under 40 | Fix the core promise first, or pivot (options below) |
+| **Month 9 (Sept 2027)** | Contribution after marketing still clearly negative with no trend toward positive; pros leaving | Narrow to the project types that work, change acquisition channels, or pivot |
+| **Month 18 (June 2028)** | City #2 can't come close to city #1's numbers within 6 months | Stop expanding; deepen city #1 and look again at the model |
 
 ## Pivot options (same skills, same technology)
 
-1. **Agent recordkeeping for financial services:** the agent-native answer to FINRA and SEC recordkeeping rules (a "Smarsh for agents").
-2. **Dispute evidence for agent purchases:** sell directly to merchants and chargeback platforms.
-3. **Robot black box first:** go straight to robot makers and their insurers, where data is scarcest.
-4. **Collateral and receivables registry:** use the same verifiable-ledger technology on double pledging in lending (see [idea #2](02-how-we-picked-this-idea.md)).
+1. **Insurance and property-manager repairs:** sell verified, documented repairs to companies that pay for many jobs.
+2. **Pro-side software first:** an AI back office for small trades (scoping, quoting, scheduling, payments), which is Homewright Pro on its own.
+3. **The scan-and-price engine as an API:** sell estimates to lenders, insurers, inspectors and real-estate platforms.
+4. **One vertical, done perfectly:** bathrooms only, nationwide, with standard designs and a tight pro network.

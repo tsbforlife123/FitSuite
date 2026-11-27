@@ -1,6 +1,6 @@
-year,ending_arr_musd,revenue_musd,gross_margin_pct,operating_expenses_musd,operating_result_musd,capital_raised_musd,round,ending_cash_musd,paying_customers,avg_acv_kusd,free_orgs,relying_parties,sealed_actions_per_month_dec,ending_headcount,arr_per_employee_kusd,burn_multiple
-2027,0.6,0.30,65,1.25,-1.05,10.5,Pre-seed $2.5M + Seed $8M,9.45,45,13.3,1500,5,50M,8,75,1.76
-2028,4.0,2.30,72,4.92,-3.26,0.0,-,6.18,220,18.2,8000,60,600M,28,143,0.96
-2029,14.0,9.00,75,15.04,-8.29,35.0,Series A $35M,32.89,600,23.3,25000,400,4B,70,200,0.83
-2030,38.0,26.00,77,35.65,-15.63,70.0,Series B $70M,87.26,1400,27.1,60000,1500,20B,150,253,0.65
-2031,85.0,61.50,78,71.30,-23.33,0.0,-,63.93,2800,30.4,120000,4000,80B,280,304,0.50
+year,cities,projects_completed,avg_project_value_kusd,gmv_musd,revenue_musd,gross_margin_pct,gross_profit_musd,marketing_musd,operating_expenses_musd,operating_result_musd,capital_raised_musd,round,ending_cash_musd,active_pros,ending_headcount,revenue_per_project_usd
+2027,1,400,14.0,5.6,0.60,55,0.33,0.48,1.68,-1.35,15.0,Pre-seed $3M + Seed $12M,13.65,40,10,1500
+2028,3,3000,16.0,48.0,5.30,62,3.29,2.65,7.85,-4.56,0.0,-,9.09,300,40,1767
+2029,10,12000,17.0,204.0,22.40,66,14.78,7.84,24.54,-9.76,40.0,Series A $40M,39.33,1200,120,1867
+2030,25,35000,18.0,630.0,70.00,69,48.30,19.60,61.60,-13.30,60.0,Series B $60M,86.03,3500,280,2000
+2031,50,80000,18.5,1480.0,165.00,71,117.15,36.30,121.30,-4.15,0.0,-,81.88,8000,520,2062

@@ -1,87 +1,78 @@
 # Brand
 
-## The name: Factstone
+## The name: Homewright
 
-- **Fact:** what actually happened. Not what the operator says happened, and not what the agent claims. The fact.
-- **Stone:** as in *set in stone*. For thousands of years, the records people most needed to trust were carved into stone, from Hammurabi's laws to boundary markers, so nobody could quietly change them. We do the same thing with math.
-- **Our stance, in one line:** we don't take sides, we keep the facts.
-
-It's short, easy to say in any language, and it says what we do. It's a two-part name, the way Cloudflare and GitHub are.
+- A **wright** is a maker or builder: a shipwright builds ships, a wheelwright builds wheels, a playwright builds plays. A **Homewright** is the one who builds your home and takes responsibility for it.
+- It sounds like **"home, right,"** as in done right. That's the promise.
+- It's warm and old-fashioned on purpose, for a company that uses new technology to bring back an old idea: one trusted person in charge of the whole job.
 
 ## Taglines
 
 | Use | Line |
 |---|---|
-| Primary | **The black box for autonomous machines.** |
-| Short | **Every action, set in stone.** |
-| Developers | **Prove what your agent did.** |
-| Buyers and insurers | **Make autonomy insurable.** |
-| Our stance | **We don't take sides. We keep the facts.** |
+| Primary | **The AI general contractor.** |
+| Product | **Film your project. We handle the rest.** |
+| The promise | **Pay for finished work, not promises.** |
+| Emotional | **Renovations without the nightmare.** |
+| For pros | **Real jobs. No lead fees. Paid in two days.** |
 
 ## Voice
 
-We sound like a good accident investigator: calm, precise, evidence first.
+We sound like the best contractor you've ever hired: calm, straight-talking, on your side.
 
-- **Show, don't claim.** Every claim links to proof: a demo, a spec, a bundle anyone can verify.
-- **Plain words.** Say "we seal every action so edits get caught," not "immutable cryptographic attestation fabric."
-- **No hype, no fear.** We don't scare people about AI. We make it accountable.
-- **Accurate.** Say *tamper-evident*, not "tamper-proof." Say *verifiable*, not "unhackable."
+- **Plain words, real numbers.** "Your bathroom: $16,500, done in 3 weeks." Never "starting at."
+- **Honest about surprises.** "We found rot behind the tub. Here's a photo, here's the price, you decide."
+- **Respect the trades.** Pros are skilled professionals, never "labor."
+- **Calm, not cute.** People are anxious about renovations, so we lower the temperature.
 
-**Words we use:** record, seal, verify, evidence, receipt, relying party, set in stone.
-**Words we avoid:** blockchain, "AI-powered," "100% secure," "tamper-proof," "revolutionary."
+**Words we use:** fixed price, verified, finished, on budget, your pro, the plan.
+**Words we avoid:** "starting at," "estimates may vary," "AI magic," "disrupting contractors."
 
 ## Look
 
 | Token | Value | Use |
 |---|---|---|
-| Granite | `#16181B` | Dark backgrounds, text on light |
-| Limestone | `#F4F1EA` | Light backgrounds |
-| Slate | `#2B3036` | Secondary surfaces, borders on dark |
-| Recorder orange | `#F26B1D` | Brand accent, main buttons. Real flight recorders are painted this kind of orange so investigators can find them after a crash |
-| Verified green | `#2FBF71` | Successful verification only |
-| Alert red | `#E5484D` | Failed verification, tampering detected |
+| Blueprint navy | `#14213D` | Main text, headers, dark backgrounds |
+| Plaster | `#F7F4EF` | Light backgrounds |
+| Tape-measure yellow | `#F5B700` | Brand accent, main buttons, highlights. The color of the tool every pro carries |
+| Slate | `#3A4250` | Secondary text and borders |
+| Verified green | `#2FBF71` | A stage approved, a project on budget |
+| Alert red | `#E5484D` | Problems that need a decision |
 
-- **Type:** Inter for the interface and text; IBM Plex Mono for hashes, events and code. Both are free and open-source.
-- **Logo direction:** a stone tablet (a rounded, very slightly irregular rectangle) with one engraved horizontal line and a small orange dot on it. It shows a single moment, set in stone.
-- **Signature moment:** the green check, and the red "tamper detected," in the verifier and the Console. Make both impossible to miss.
+- **Type:** Inter for the interface; Fraunces (a warm serif) for headlines. Both are free and open-source.
+- **Logo direction:** a house outline drawn in one continuous line, with the roof's peak formed by a small check mark, meaning done right.
+- **Photography:** real homes, real pros, real before-and-after shots. No stock-photo smiles.
 
 ## Product names
 
-Factstone **Recorder** · **Ledger** · **Replay** · **Receipts** · **Console** · **Comply** · **Score** · **Cover** · **Factstone for Robots**
-
-Evidence bundles use the file extension **`.fact`**. The command-line tool is **`factstone`**.
+**Homewright** (the homeowner app) · **Homewright Scan** · **Homewright Price Guarantee** · **Homewright Pay** · **Homewright Record** · **Homewright Pro** (for tradespeople) · **Pro Plus**
 
 ## Name availability (checked 27 November 2026)
 
 | Where | Status |
 |---|---|
-| Companies, apps and brands (web search) | None found using "Factstone" |
-| GitHub username or organization `factstone` | Free |
-| GitHub repositories named "factstone" | None |
-| Package name `factstone` on PyPI, npm and crates.io | Free |
-| Domains (factstone.com, .ai, .dev) | Not checked yet. Check before buying |
-| US trademark (USPTO, classes 9 and 42) | Not checked yet. Search before filing |
+| Companies, apps and brands (web search) | None found using "Homewright" |
+| GitHub username or organization `homewright` | Free |
+| Domains (homewright.com, .ai, gethomewright.com) | Not checked yet. Check before buying |
+| US trademark (USPTO, classes 35, 37, 42) | Not checked yet. Search before filing |
 
 ## Names we considered
 
 | Name | Why not |
 |---|---|
-| Amberbox | Taken: AmberBox Gunshot Detection (YC W16, amberbox.com) is a security company. Too close |
-| Proofstone | Another project already has the `proofstone` GitHub organization and proofstone.dev |
-| Sworn | SWORN.ai already exists (AI for first responders) |
-| Avow | Avowex already calls itself "the trust layer for AI agents" |
-| Proofbox | Already a proof-of-existence product for intellectual property |
-| Veracord | One letter away from Veracode, a large security company |
-| Deedbox, Deedstone | Free, but "deed" reads as real-estate paperwork |
-| Hashbox | Free, but to people who don't code, "hash" sounds like drugs |
-| Sealstone, Verastone, Keepstone, Vouchstone, Truthstone | GitHub usernames already taken |
-| Thoth, Acta, Countersign, Stele, Proofline, Muninn, Witness | Hard to pronounce, or already used in or near this space |
+| Foreman | Used by many companies and an open-source project |
+| Punchlist | Already an app |
+| Joist | Already an estimating and invoicing app for contractors |
+| Levelset | Construction payments software (owned by Procore) |
+| Hearth | Contractor financing company |
+| Super | Already a home-warranty brand |
+| Homeproof | GitHub name taken; "proof" reads as waterproofing |
+| Factstone, Amberbox | From our earlier idea (Amberbox is also taken by a security company) |
 
 ## To do (this week)
 
-- [ ] Claim the `factstone` GitHub organization (free, takes a minute).
-- [ ] Check and buy the best domain available: factstone.com, factstone.ai, factstone.dev or getfactstone.com.
-- [ ] Search the USPTO database for "FACTSTONE" in classes 9 and 42, then file an intent-to-use application ([setup](15-company-setup.md)).
-- [ ] When the SDK ships, publish real (small) first releases on PyPI and npm to hold the package names.
-- [ ] Commission a logo based on the direction above.
-- [ ] Landing page: the tagline, the tamper demo video, a waitlist, and a link to the open-source repo.
+- [ ] Claim the `homewright` GitHub organization and social handles.
+- [ ] Check and buy the best domain.
+- [ ] USPTO trademark search, then an intent-to-use filing.
+- [ ] Commission a logo from the direction above.
+- [ ] Landing page: "Film your project. Get a fixed price." plus a waitlist, a pro sign-up, and the 60-second price demo.

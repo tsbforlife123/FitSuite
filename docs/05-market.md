@@ -2,61 +2,62 @@
 
 ## The short version
 
-Trust infrastructure for autonomous machines is a new category, but it has old, proven analogs. If agents and robots do a meaningful share of the world's work, then proving what they did becomes a normal cost of doing business, like security and compliance today. IDC's forecast of $1.3 trillion in AI spending in 2029 says they will. A company that owns that record can be very large.
+US homeowners spend about **$520 billion a year** improving and repairing their homes. The industry is extremely fragmented: no company holds more than 5%, and over 80% of remodelers have fewer than five workers. There's no trusted brand that owns the outcome. A company that becomes the default way to get home projects done right can be very large, even with a small share.
 
-## Three ways to size it
+## Sizing it
 
-### 1. Share of spending (top-down)
+### Top-down
 
-Companies already spend a real slice of their IT budgets on security and compliance. If trust and evidence for AI take just **0.5–1% of AI spending**, that's **$6.5–13B a year by 2029**. That's before robots, insurance and payments.
-
-### 2. Who pays (bottom-up, around 2030)
-
-| Segment | Count (estimate) | Avg. spend per year | Market |
-|---|---:|---:|---:|
-| AI agent vendors selling to businesses | 20,000 | $25K | $0.5B |
-| Companies running their own agents | 100,000 | $40K | $4.0B |
-| Regulated firms that need compliance-grade retention (finance, insurance, health, government) | 10,000 | $250K | $2.5B |
-| Network services: verification API, dispute evidence, risk data | — | — | $1.0–2.0B |
-| **Software total** | | | **~$8–9B** |
-| Physical machines (robots, drones, vehicles) at $50–200 per machine per year | 10–50M machines | | +$1–5B |
-| Insurance programs (our share of commissions on AI and robot liability premiums) | | | +$0.5–2B |
-
-These are assumptions to test, not facts. The point is that several separate kinds of buyer each add up to billions.
-
-### 3. What similar companies became
-
-| Company | What it does | Size |
+| Layer | Size | Notes |
 |---|---|---|
-| **Axon** | Police body cameras plus Evidence.com, the system of record for police evidence | $2.8B revenue in 2025 (+33%); software is 43% of revenue |
-| **Cloudflare** | Sits in the path of internet traffic, with a free tier and network-wide threat intelligence | $2.17B revenue in 2025; 332,466 paying customers |
-| **Vanta** | Compliance evidence that startups need to sell to big companies | $300M ARR (April 2026); 16,000+ customers |
-| **Credit bureaus** | The neutral record that every lender relies on | Each one makes billions a year |
-| **Smarsh, Global Relay** | Required recordkeeping for regulated communications | Large private companies; very sticky, because records are kept for 7+ years |
+| All US home improvement and repair | ~$520B / year | Harvard JCHS; flat through 2027 |
+| Our first categories (bathrooms, flooring, painting, drywall, doors, fixtures, decks and fences) | ~$150–200B / year | Common, repeatable, short projects (estimate) |
+| Later: kitchens, basements, windows and doors, aging-in-place, insurance repairs | Most of the rest | After the core loop works |
 
-Factstone combines three of these patterns:
-- **Axon's:** be the system of record for evidence.
-- **Vanta's:** proof that unblocks sales.
-- **Cloudflare's:** a free tier, then a network.
+### Bottom-up (2031 target)
 
-## Why this can be Cloudflare-sized
+- 50 metro areas × 1,600 projects a year each = **80,000 projects.**
+- At an average of $18,500, that's **$1.48 billion of project value**, about 0.3% of the market.
+- **Revenue at a 10% fee plus other income: about $165M.**
 
-1. **It's horizontal.** One recorder for every agent, framework, model and industry.
-2. **It compounds.** Each new relying party (buyer, insurer, auditor, court) makes the record more valuable to every vendor. Each new vendor brings more relying parties.
-3. **It's sticky by nature.** Evidence has to be kept for years. Nobody moves seven years of sealed records on a whim.
-4. **It expands naturally.** Records, then receipts, then disputes, then risk scores, then insurance, then physical machines. Each step uses the same ledger.
-5. **Revenue grows with the world, not with seats.** Each agent takes more actions every year, so our revenue grows as customers succeed. We target net revenue retention above 130%.
+That leaves enormous room to grow. Reaching 2–3% of US home improvement spending would mean about $10–15B of project value a year, which is over $1B of fee revenue before adding software, financing and services.
 
-## Expansion map
+### Typical project sizes (2026)
 
-| Phase | Market | Buyer | Why they pay |
-|---|---|---|---|
-| 1 | AI vendors | CTO or founder | Pass security reviews and close big deals |
-| 2 | Enterprises and regulated firms | Security, risk, compliance and legal leads | EU AI Act, FINRA/SEC rules, internal audit, incident response |
-| 3 | Payments and commerce | Merchants, payment processors, card issuers, chargeback platforms | Win or prevent disputes over agent purchases |
-| 4 | Insurance | Insurers, insurance agencies, brokers | Underwrite and settle AI and robot claims |
-| 5 | Physical machines | Robot, drone and vehicle makers, and their fleets | Liability, insurance, certification, regulators |
+| Project | National average | Our fee (10%) |
+|---|---:|---:|
+| Small job bundle (painting, fixtures, drywall) | $1,500–5,000 | $150–500 |
+| Bathroom remodel | ~$12,000–16,500 | ~$1,200–1,650 |
+| Kitchen remodel (mid-range) | ~$27,000 | ~$2,700 |
+
+## Comparable companies
+
+| Company | What it shows | Size |
+|---|---|---|
+| **ServiceTitan** | Contractors pay well for software that runs their business | $961M revenue in fiscal 2026 (+24%) |
+| **Angi and Thumbtack** | Homeowner demand for finding pros online is huge, but lead-based | Angi is a billion-dollar-revenue business; Thumbtack was valued at $3.2B in 2021 |
+| **Block Renovation** | Homeowners pay for accountability | Raised over $100M for managed renovations |
+| **RenoFi** | Financing renovations is a business on its own | $22M Series B in March 2026; $65M raised in total |
+
+Homewright combines:
+- **What homeowners want:** someone accountable (Block).
+- **What pros need:** software that runs their business (ServiceTitan).
+- **Online scale:** Angi and Thumbtack, but paid for results instead of leads.
+
+## Why this can get very big
+
+1. **It's one of the biggest consumer spending categories with no trusted brand.** Most people can name a bank, an airline and an online store, but not a contractor brand.
+2. **Local winners compound.** In each city, the best pros and the most homeowners attract each other.
+3. **Data improves the product.** More jobs make prices more accurate, which makes the guarantee cheaper, which brings more jobs.
+4. **The record keeps customers.** Homeowners come back for the next project, maintenance, insurance repairs, and the sale of the house.
+5. **It goes beyond renovations:**
+   - Repairs and maintenance plans.
+   - Insurance repairs (water and storm damage, with insurers paying).
+   - Landlords and property managers.
+   - Pre-sale renovations with real-estate agents.
+   - Financing and materials.
+   - New construction (backyard units) and other countries.
 
 ## Sources
 
-[IDC AI spending forecast](https://www.idc.com/resource-center/press-releases/agentic-ai-to-dominate-it-budget-expansion-over-next-five-years-exceeding-26-of-worldwide-it-spending-and-1-3-trillion-in-2029-according-to-idc/) · [Axon FY2025](https://www.prnewswire.com/news-releases/axon-reports-q4-2025-revenue-of-797-million-up-39-year-over-year-302696190.html) · [Cloudflare 10-K, FY2025](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm) · [Vanta passes $300M ARR](https://vanta.com/resources/vanta-crosses-300m-in-arr-as-growth-accelerates)
+[Harvard JCHS LIRA outlook](https://www.jchs.harvard.edu/press-releases/remodeling-growth-slow-sharply-early-2027) · [Harvard JCHS on 20 years of remodeling firms](https://www.jchs.harvard.edu/blog/bigger-market-more-players-what-20-years-data-reveal-about-remodeling-industry) · [IBISWorld: number of remodeling businesses](https://www.ibisworld.com/united-states/number-of-businesses/residential-remodeling/2013/) · [VerticalIQ: residential remodelers](https://verticaliq.com/product/residential-remodelers) · [This Old House: bathroom costs](https://www.thisoldhouse.com/bathrooms/bathroom-remodel-cost) · [Fixr: bathroom costs](https://www.fixr.com/costs/bathroom-remodeling) · [NerdWallet: kitchen costs](https://www.nerdwallet.com/home-ownership/home-improvement/learn/kitchen-remodel-cost) · [ServiceTitan FY2026 results](https://investors.servicetitan.com/news-releases/news-release-details/servicetitan-announces-fiscal-fourth-quarter-and-full-fiscal) · [RenoFi Series B](https://fintech.global/2026/03/04/renofi-closes-22m-to-expand-ai-renovation-platform/) · [Block Renovation (2021)](https://techcrunch.com/2021/11/09/block-renovation-gears-up-for-national-expansion-following-50m-round)

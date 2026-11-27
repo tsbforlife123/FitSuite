@@ -1,55 +1,49 @@
 # Competition
 
-We're not first, and that's fine: Akamai came before Cloudflare, and SourceForge came before GitHub. The question is who becomes the **default**. This is the honest map as of November 2026.
+Plenty of companies touch home projects. None of them **owns the outcome for the homeowner, using AI, at scale**. This is the honest map as of November 2026.
 
 ## The landscape
 
-| Category | Examples | What they're good at | Why they don't own *evidence* | How we relate |
+| Category | Examples | What they're good at | Why they don't own the outcome | How we relate |
 |---|---|---|---|---|
-| **Early evidence startups and open source** | Action State (EvidenceBook, Countersign), Traceseal, CertNode, TraceAgent, Agnys, Weilliptic Receipts, Zerker Labs (SRI spinout), WitnessKit, Agent-Aegis; open specs like Agent Receipts | Signing and hash-chaining agent actions; transparency logs | Tiny, little distribution, no relying-party network; mostly building blocks | Out-execute them. Use the same open standards, so we're the easiest to integrate |
-| **AI observability** | Datadog, Dynatrace (with Arize), Splunk/Cisco (with Galileo), ClickHouse (with Langfuse), Braintrust, LangSmith | Debugging, testing, dashboards | Built for the operator's engineers: sampled, short retention, editable. A counterparty can't rely on it | Integrate through OpenTelemetry: "debug in your observability tool, prove it with Factstone" |
-| **Agent control planes and governance** | Microsoft Agent 365, ServiceNow AI Control Tower, Okta and Entra agent identity, Credo AI, IBM watsonx.governance | Inventories, identity, access policy | Record who was *allowed* to connect, not a verifiable record of what *happened*. Tied to one platform, not neutral | Seal their policy decisions as evidence. Be the neutral record they point to |
-| **Compliance archiving** | Smarsh, Global Relay, Theta Lake | Regulated recordkeeping, surveillance, eDiscovery | Capture chat products through vendor compliance APIs, not the tool calls of agents companies build themselves. Not built for developers, and outsiders can't verify them | Partner: export records into them for regulated customers. Possible acquirer later |
-| **Compliance automation** | Vanta, Drata | SOC 2 and ISO programs, trust centers | Prove *policies and settings*, not what actually ran | Integrate: Factstone satisfies their AI controls. Sell together |
-| **Agent runtime security** | Certiv; Lakera (Check Point), Prompt Security (SentinelOne), Protect AI (Palo Alto Networks) | Blocking bad actions | They prevent, they don't prove. Security vendors aren't neutral evidence | Complementary: we seal their block/allow decisions |
-| **AI insurance and standards** | AIUC (AIUC-1), Armilla, Testudo, Munich Re aiSure | Underwriting, certification | Need behavior and loss data they can trust | Partners first. Maybe our own insurance program later |
-| **Clouds and model providers** | AWS, Google Cloud, Azure; model providers' enterprise compliance APIs | Built-in logs inside their own platform | One platform each, and a party to any dispute | Pull them in as sources. Neutrality is what we sell |
-| **Payment authorization** | AP2 and Verifiable Intent (FIDO), Visa Intelligent Commerce, Mastercard Agent Pay; chargeback platforms | Proving what the user authorized | Prove *intent*, not what the agent did between the instruction and the checkout | Complete the chain: mandate → actions → outcome |
+| **Lead marketplaces (now with AI)** | Angi (AI Helper; apps in ChatGPT and Gemini), Thumbtack (AI experience, April 2026), Houzz, Yelp, Porch | Huge homeowner traffic; AI scoping and matching | Paid when pros buy leads or ads, so they step back after the match. No price guarantee, no money held until work is done, no project management | Compete for homeowners; win pros who are tired of paying for leads |
+| **Managed renovation (human-run)** | Block Renovation (raised $100M+), Sweeten, Remodelmate (10% fee, stage payments), Made Renovation, Ergeon (fences) | Accountability; proved homeowners pay for it | Expensive human project managers and estimators; regional; slow to scale | The same promise, run by AI so it can scale |
+| **AI estimating and homeowner apps** | GetEstimate (price range from a video), HomeWiP (3D/AR), Buildshop, Renovate Simply, SimplifyReno, Homeprobuilders (2026) | Pieces of the experience | Estimates or tracking, but nobody accountable for the result | We do the whole job; we could partner or acquire |
+| **Payment protection** | ContractorsNest (escrow-style payments) | Safer payments | Payments only, no planning, matching or managing | Part of our product |
+| **Contractor software** | ServiceTitan ($961M revenue), Jobber, Housecall Pro, Buildertrend, Houzz Pro; AI tools like Handoff and Billdr | Running a contractor's business | Built for the contractor, not the homeowner | Homewright Pro competes for small trades. We can also integrate |
+| **Financing** | RenoFi ($65M raised), SoFi, Hearth | Paying for projects | Money, not management | Partners: we refer, they lend |
+| **Big-box retail** | Home Depot and Lowe's installation services | Brand, materials, installers for their products | Mainly installs what they sell, not whole-project management | Possible partners for materials, or acquirers |
+| **Commercial property** | WeReno (YC; Hilton, Starbucks and other chains) | Maintenance and projects for chains | Commercial focus | Different market for now |
 
 ## "What if…"
 
-**…Datadog, or another observability giant, adds tamper-evident logs?** Some will, for some customers. But their customer is the operator, their pricing pushes toward sampling and short retention, and they sell to engineers. Evidence needs every action captured, years of retention, legal workflows, receipts between companies, and acceptance by *outsiders*. We integrate with them, so customers use both.
+**…Angi or Thumbtack copy us?** They can copy features. Copying the model means holding customer money, guaranteeing prices, managing jobs and accepting liability, and it would undercut lead revenue from the many pros who pay them. They'd have to become a different company. More likely, they keep improving matching while we own the job.
 
-**…Microsoft builds it into Agent 365?** Microsoft sells models, agents and clouds. When the dispute involves Microsoft's own stack, or the agent runs somewhere else, a Microsoft log isn't neutral. Large customers run agents across several clouds and models. Microsoft is more likely to partner with us, or buy us.
+**…Home Depot does it?** It's a natural partner (materials and installers) and a possible acquirer. Its installation business centers on products it sells. Managing a whole remodel across trades is a different operation.
 
-**…a model provider ships "verified logs"?** Same problem: they're a party to the dispute, and agents use many models. It helps us if they emit signed events we can pull in.
+**…a well-funded managed-renovation company adds AI?** That's the closest threat. Our edge is being built AI-first, so costs fall as we grow, plus the Pro side and the data flywheel. Speed in our first cities matters.
 
-**…Smarsh extends to agents?** They will, for chat-style tools at regulated firms. But they're slow, rely heavily on services, and aren't built for developers or for verification by outsiders. We'd rather be their best source of agent records than fight them in their core market.
+**…homeowners and pros go around us after one job?** It will happen sometimes. We make staying worth more than leaving:
+- For homeowners: price and workmanship guarantees, payment protection, the home record.
+- For pros: fast pay, no lead fees, free tools, bigger jobs as their ranking grows.
 
-**…an open standard turns this into a commodity?** We want the standard to be open, and we intend to lead it. Chainguard grew up around open-source Sigstore. The money isn't in the hash function. It's in:
-- Running the log at scale.
-- Compliance and retention.
-- The Console.
-- The network of relying parties.
+We also take a lower fee than a typical GC markup.
 
 ## Our moats, in the order they form
 
-1. **Speed and developers who love us** (months 0–12): the best SDKs and docs, every framework, built for MCP from the start.
-2. **Standards position** (years 1–2): the reference implementation of the open formats.
-3. **Switching costs** (year 1 on): years of sealed evidence, legal holds, retention duties.
-4. **Trust credentials** (years 1–3):
-   - SOC 2 Type II, ISO 27001 and ISO 42001.
-   - Attestations for regulated recordkeeping.
-   - Evidence that audits, arbitrators and courts have accepted.
-5. **The relying-party network** (year 2 on): buyers, insurers, auditors and payment players who *expect* Factstone records. This is the real moat.
-6. **Data** (year 3 on): the largest anonymized, aggregate dataset of what autonomous machines actually do and how they fail. It feeds underwriting and benchmarks.
+1. **Product and speed** (months 0–12): the fastest, clearest scope-and-price experience anywhere, and the pros' favorite app.
+2. **Local density** (year 1+): in each city, the deepest bench of verified pros and the most homeowner demand.
+3. **Cost data** (year 1+): the best prices in the industry, so we can afford a guarantee others can't.
+4. **Pro track records** (year 2+): stage-by-stage performance data on every pro. It's a ranking no review site can match, and pros don't want to lose it.
+5. **Brand and guarantee** (years 2–3+): "Homewright it" becomes what people say when they mean *get it done right*.
+6. **The home record** (year 3+): every home we touch has a record that brings the owner back, and later buyers and insurers.
 
 ## Our honest weaknesses
 
-- **No track record with banks or insurers.** We fix that with advisors, and an experienced sales lead after the seed round.
-- **Competitors use similar cryptography.** We'll win on distribution, product and partners, not on math.
-- **We'll hold sensitive data,** even if it's encrypted. One security incident could be fatal, so security is a founding discipline, not a later hire.
+- **We don't have construction experience yet.** The first hire is an experienced project manager or GC as head of field operations, plus advisors from the trades.
+- **Physical-world mistakes are expensive.** We start small (bathrooms and small jobs), inspect heavily, and grow the guarantee as data grows.
+- **Expanding city by city is slow.** We write the city playbook from city #1 and only expand once a city's numbers work.
 
 ## Sources
 
-[IETF Agent Audit Trail draft](https://datatracker.ietf.org/doc/draft-sharif-agent-audit-trail/) · [Action State EvidenceBook](https://www.efficientlyconnected.com/action-state-evidencebook-ai-agent-evidence-layer/) · [Traceseal](https://dev.to/traceseal/proving-what-your-ai-agent-did-introducing-traceseal-5bpn) · [CertNode](https://certnode.io/solutions/ai-agents) · [TraceAgent](https://www.traceagent.dev/) · [Weilliptic Receipts](https://weilliptic.ai/receipts/) · [Zerker Labs](https://www.sri.com/press/story/sri-spinout-zerker-labs-is-building-trust-and-verification-products-for-the-agentic-economy/) · [Certiv](https://www.geekwire.com/2026/seattle-startup-certiv-launches-with-4-2m-to-build-endpoint-security-layer-for-ai-agents/) · [ClickHouse and Langfuse](https://siliconangle.com/2026/01/16/database-maker-clickhouse-raises-400m-acquires-ai-observability-startup-langfuse/) · [Dynatrace and Arize](https://www.techtarget.com/it-strategy/news/366648773/Dynatrace-acquires-Arize-for-AI-agent-development) · [Braintrust Series B](https://siliconangle.com/2026/02/17/braintrust-breaks-80m-series-b-funding-round-become-observability-layer-ai/) · [Microsoft Agent 365 GA](https://microsoft.com/en-us/security/blog/2026/05/01/microsoft-agent-365-now-generally-available-expands-capabilities-and-integrations) · [Smarsh and Claude Enterprise](https://www.smarsh.com/press-release/smarsh-introduces-new-anthropic-integration-to-capture-and-govern-claude-enterprise-data-within-its-platform) · [FIDO: AP2 and Verifiable Intent](https://www.fidoalliance.org/building-the-trust-layer-for-agentic-payments-with-ap2-and-verifiable-intent/)
+[Thumbtack AI experience](https://www.businesswire.com/news/home/20260430186888/en/Thumbtack-Introduces-AI-Powered-Experience-to-Reinvent-How-Homeowners-Care-for-Their-Homes) · [Angi in ChatGPT](https://www.nasdaq.com/press-release/angi-launches-angi-app-chatgpt-2026-03-04) · [Angi AI Helper](https://www.angi.com/press/angi-ai-helper) · [Block Renovation](https://techcrunch.com/2021/11/09/block-renovation-gears-up-for-national-expansion-following-50m-round) · [Remodelmate](https://technical.ly/organization/remodelmate) · [GetEstimate](https://getestimate.net/) · [Buildshop](https://www.jlconline.com/products-tools/buildshop-launches-all-in-one-construction-app-for-homeowners_o/) · [Homeprobuilders](https://www.startuphub.ai/startups/homeprobuilders) · [ContractorsNest](https://www.mychesco.com/?p=655518) · [Handoff](https://www.handoff.ai/) · [Billdr](https://www.billdr.ai/) · [ServiceTitan FY2026](https://investors.servicetitan.com/news-releases/news-release-details/servicetitan-announces-fiscal-fourth-quarter-and-full-fiscal) · [RenoFi](https://fintech.global/2026/03/04/renofi-closes-22m-to-expand-ai-renovation-platform/) · [WeReno (YC)](https://ycombinator.com/companies/wereno)

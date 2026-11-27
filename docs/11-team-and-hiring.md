@@ -2,74 +2,74 @@
 
 ## Founders
 
-We're two founders, and at least one of us writes code. Split the jobs on day one:
+| Role | Owns |
+|---|---|
+| **CEO** | Homeowners, pros, partners, fundraising, hiring the field team, and the brand. In the first months, also sells jobs and runs projects |
+| **CTO** | Scan, scope and pricing AI, the apps, payments and data. Also does estimate reviews and photo checks by hand until they're automated |
 
-| Role | Owns | Still codes? |
-|---|---|---|
-| **CEO ("outside")** | Customers, sales, fundraising, partners, the standards and regulation story, hiring for non-engineering roles | Yes for the first ~6 months (SDKs, integrations, demos), then less |
-| **CTO ("inside")** | Architecture, ledger and cryptography, security, infrastructure, hiring engineers | Yes, and owns quality |
+- If only one of us codes, the coder is CTO.
+- If we both do, the CEO is whoever loves talking to homeowners and tradespeople more.
+- In the first 90 days, **both of us run projects.** No one should build software for a job they haven't done.
 
-- If only one of us codes, the coder is CTO and the other is CEO from day one.
-- If we both code, the CEO is whoever gets more energy from customers and investors. Somebody has to own talking to the outside world every day.
-- Write down how we decide when we disagree. For example: the CEO decides business questions, the CTO decides technical ones, and either of us can call a 24-hour pause.
-
-**Founder agreement (week 1) covers:**
-- The equity split (near-equal is normal for founders starting together).
+**Founder agreement (week 1):**
+- Near-equal equity is normal for founders starting together.
 - Four-year vesting with a one-year cliff.
 - All IP assigned to the company.
-- Time commitment: both full-time by a written date.
+- Full-time commitment by a written date.
 - What happens if one of us leaves.
-- Salaries: none, or minimal, until we raise.
+- No salary, or a minimal one, until we raise.
+
+## Hire #1 matters most: Head of Field Operations
+
+An experienced residential project manager or general contractor (8+ years, bathrooms and kitchens). They have run crews, priced jobs and dealt with inspectors, and they're excited about AI doing the paperwork. They:
+- Set the quality bar and the stage checklists.
+- Vet pros.
+- Train coordinators and inspectors.
+- Become our credibility with tradespeople.
+
+This person may deserve co-founder-level equity (1–5%) if they join before the pre-seed.
 
 ## First 12 hires
 
-| # | Role | When | Why this role, then |
+| # | Role | When | Why |
 |---|---|---|---|
-| 1 | Founding engineer: distributed systems and storage | Q2 2027 (after pre-seed) | The ledger has to scale and never lose an event |
-| 2 | Founding engineer: SDKs, integrations, developer experience | Q2 2027 | Distribution comes through integrations: every framework, every language |
-| 3 | Developer advocate and technical writer | Q3 2027 | Docs, demos, Incident Reports and community are our top channel |
-| 4 | Security and compliance engineer | Q3 2027 | SOC 2, key management, cryptography review. Trust is the product |
-| 5 | Founding sales lead (first sales hire) | Q4 2027 (after seed) | Someone who has sold security or compliance software to large companies |
-| 6 | Design engineer | Q1 2028 | Replay and the Console have to make evidence easy to understand |
-| 7 | Solutions engineer | Q1 2028 | Enterprise pilots, security reviews, integrations |
-| 8 | Partnerships lead: insurance and audit | Q2 2028 | Builds the relying-party network with insurers and auditors |
-| 9 | Engineer: ledger and platform | Q2 2028 | Multiple regions, retention, write-once storage |
-| 10 | Engineer: SDKs and MCP | Q2 2028 | More frameworks; groundwork for receipts |
-| 11 | Customer success | Q3 2028 | Keeping and growing customers (net revenue retention above 130%) |
-| 12 | Engineer: Console and Verification API | Q3 2028 | The network's front door |
+| 1 | Head of Field Operations (ex-GC or project manager) | Q1 2027 | Quality, pros, credibility |
+| 2 | iOS engineer (ARKit, RoomPlan, camera) | Q2 2027 (after pre-seed) | The scan is the magic moment |
+| 3 | ML engineer (vision, pricing models) | Q2 2027 | Estimate accuracy is the moat |
+| 4 | Full-stack engineer (Pro app, payments, agent) | Q2 2027 | The core loop |
+| 5 | Pro community lead | Q3 2027 | Recruit and keep the best pros |
+| 6 | Project coordinators ×2 | Q3 2027 | The humans behind the AI agent |
+| 7 | Growth marketer (content and local) | Q3 2027 | Homeowner demand at a sane cost |
+| 8 | Field inspectors (part-time or contract) | Q3 2027 | Spot checks |
+| 9 | Partnerships lead (agents, lenders, inspectors) | Q1 2028 (after seed) | Lower-cost demand |
+| 10 | City manager, city #2 | Q1 2028 | Copy the playbook |
+| 11 | Finance and compliance lead | Q1 2028 | Licensing, payments, insurance, the guarantee reserve |
+| 12 | Product designer | Q1 2028 | Make complex projects feel simple |
 
-**Later leaders:**
-- VP of Engineering, at around 15 engineers.
-- Head of Policy and Standards, in 2028.
-- Head of Insurance Products and a Robotics lead, in 2029.
-- CFO, before the Series B.
+**Each new city** gets a city manager, 2–3 coordinators, a pro community lead and contract inspectors. Engineering stays central.
 
 ## How we hire
 
-- **The bar:** would this person raise the average of the team? If unsure, the answer is no.
-- **The process:** a paid work trial (1–3 days on a real problem) beats puzzles.
-- **Pay:** early salaries are around 70–85% of market, plus meaningful equity. Founding engineers typically get 0.5–2%, vesting over four years. Share salary bands internally from hire #1.
-- **Where:** in person or hybrid for the first ~15 people, because proximity creates speed. Remote later.
+- **The bar:** would this person raise the average of the team?
+- **For field roles:** watch them do the work. Walk a real job site together; ask them to scope and price a real bathroom.
+- **Pay:** early salaries around 70–85% of market, plus meaningful equity. Share salary bands from hire #1.
+- **Respect the trades.** Anyone who looks down on tradespeople doesn't belong here.
 
 ## Values
 
-1. **Verify, don't trust.** That applies inside the company too: decisions come with written reasons and data.
-2. **Neutral, always.** We never take sides between the parties to a record.
-3. **Customer data is not ours.** We design things so that we *can't* read it.
-4. **Ship weekly.** Small, real, and in customers' hands.
-5. **Write it down.** Plans, decisions and post-mortems live in this repository.
+1. **Promises are sacred.** If we quote a price or a date, we keep it, or we make it right.
+2. **Pros are partners.** We win only if the best tradespeople want to work with us.
+3. **Proof over promises.** Photos, checklists, data. Pay follows proof.
+4. **Do the job before automating it.** Every automation starts as something we did by hand.
+5. **Write it down.** Plans, playbooks, post-mortems: all in this repository.
 
-## Advisors (recruit 4 in the first 6 months)
+## Advisors (recruit 3–4 in the first 6 months)
 
 | Advisor | Why |
 |---|---|
-| Transparency-log and cryptography expert (from the Certificate Transparency, Sigstore or SCITT communities) | Get the core right, and earn credibility with security buyers |
-| Insurance underwriting leader (cyber or AI) | Design data that insurers will actually use |
-| Regulatory lawyer (EU AI Act, FINRA and SEC recordkeeping) | Shape the compliance packs and the story of Factstone as evidence |
-| Sales and marketing leader who scaled a developer-first security or compliance company | Avoid the classic mistakes of enterprise sales |
+| A veteran remodeler or GC who has run a 20+ person company | Quality, pricing, pro relationships |
+| An operator from a home-services marketplace or managed-renovation company | Avoid their mistakes |
+| A construction or consumer-protection lawyer | Contracts, licensing, payments |
+| A marketplace growth leader | City launches, acquisition costs |
 
-Typical terms are 0.1–0.5% each, vesting over two years, on a standard advisor agreement such as the FAST template.
-
-## Board
-
-Founders only until the seed round. The seed lead may take a seat. Around Series A or B, add an independent director with security or insurance experience.
+Typical terms: 0.1–0.5% each, vesting over two years, on a standard advisor agreement.
