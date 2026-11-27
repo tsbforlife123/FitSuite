@@ -1,3 +1,24 @@
-/build*/
-/dist/
-*.part
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build output and dependencies (for code added later)
+node_modules/
+dist/
+build/
+target/
+__pycache__/
+*.pyc
+.venv/
