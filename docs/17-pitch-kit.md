@@ -2,11 +2,11 @@
 
 ## One-liner
 
-**Amberbox is the black box for autonomous machines: a neutral, tamper-evident record of everything an AI agent or robot does, which customers, insurers and courts can verify.**
+**Factstone is the black box for autonomous machines: a neutral, tamper-evident record of everything an AI agent or robot does, which customers, insurers and courts can verify.**
 
 ## 30 seconds
 
-> AI agents now move money, change records and talk to customers on their own. When one gets something wrong, the only record is the operator's own logs. The operator can edit them, and nobody else can check them. Insurers have started writing AI out of their policies because they can't see what happened. Amberbox is a one-line install that seals every action an agent takes into evidence anyone can verify, and shares it with the people who need to trust it. We start with AI vendors who need to pass security reviews at big companies, and we're building the network of buyers, insurers and auditors who rely on that evidence. Flight recorders made flying insurable. We're doing the same for autonomous machines.
+> AI agents now move money, change records and talk to customers on their own. When one gets something wrong, the only record is the operator's own logs. The operator can edit them, and nobody else can check them. Insurers have started writing AI out of their policies because they can't see what happened. Factstone is a one-line install that seals every action an agent takes into evidence anyone can verify, and shares it with the people who need to trust it. We start with AI vendors who need to pass security reviews at big companies, and we're building the network of buyers, insurers and auditors who rely on that evidence. Flight recorders made flying insurable. We're doing the same for autonomous machines.
 
 ## Two minutes
 
@@ -24,7 +24,7 @@ Add three things to the 30-second version:
 
 ## Deck (12 slides)
 
-1. **Title:** Amberbox. The black box for autonomous machines.
+1. **Title:** Factstone. The black box for autonomous machines.
 2. **The story:** the refund agent that issued 212 refunds overnight. Who's liable? Where's the record?
 3. **The problem:** today's logs are editable, incomplete, unverifiable and private. Buyers stall, insurers exclude, disputes drag on.
 4. **Why now:** five forces. Agents act, insurers retreat, agents pay, regulators require logs, robots arrive.
@@ -42,7 +42,7 @@ Add three things to the 30-second version:
 
 ## Three-minute demo
 
-1. **Install:** `pip install amberbox`, then add one `init()` line to a sample refund agent.
+1. **Install:** `pip install factstone`, then add one `init()` line to a sample refund agent.
 2. **Run:** the agent handles five tickets. One contains an email with a prompt injection.
 3. **Replay:** open the run. Show what the agent saw, the policy decision and the tool call.
 4. **Share:** create an evidence link for "the customer," with card numbers redacted.
@@ -56,7 +56,7 @@ Add three things to the 30-second version:
 
 > Subject: the "what did your agent do?" question in security reviews
 >
-> Hi {name}, we're building Amberbox, a black box for AI agents. One line of code seals every action your agent takes into a record your customers can verify themselves, without trusting your logs. We're looking for 10 design partners who sell agents to large companies. It's free for six months, built around your next security review. Worth 20 minutes this week?
+> Hi {name}, we're building Factstone, a black box for AI agents. One line of code seals every action your agent takes into a record your customers can verify themselves, without trusting your logs. We're looking for 10 design partners who sell agents to large companies. It's free for six months, built around your next security review. Worth 20 minutes this week?
 
 **To an insurer or broker**
 
@@ -66,7 +66,7 @@ Add three things to the 30-second version:
 
 **To an investor**
 
-> Subject: Amberbox, the black box for autonomous machines
+> Subject: Factstone, the black box for autonomous machines
 >
 > Hi {name}, a quick update from two founders. We've built a recorder that seals AI agents' actions into evidence anyone can verify. In {N} weeks we have {X} design partners, {Y} sealed actions a week, {Z} paying customers, and {a buyer at a large company / an insurer} verifying our records. We're raising {amount} to reach {milestone}. Our two-page memo is attached. Could we show you a three-minute demo?
 

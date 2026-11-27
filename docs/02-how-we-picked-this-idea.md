@@ -44,8 +44,8 @@ The scores are judgment calls, not math. They force an honest comparison.
 
 ## The best runners-up
 
-- **Collateral registry (#2)** is the best non-AI idea we found. The 2025–26 private-credit blowups (First Brands, Tricolor, the UK's Market Financial Solutions) all trace back to assets pledged twice with no shared record. It's huge, but Setpoint already has the distribution. Our way in would be a strictly neutral, privacy-preserving registry for lenders outside Setpoint's network, or for trade receivables across borders. It uses the same "verifiable records" skills as Amberbox, so it's worth watching.
-- **Behavioral anti-cheat (#3)** is where we have the most unfair advantage. The input analysis behind our earlier project, FitSuite (flick detection and mouse-motion analysis), is how you catch computer-vision aimbots that kernel anti-cheat can't see. The market is smaller, maybe a $1–3B ceiling. But telling human input from machine input is a capability Amberbox could use later.
+- **Collateral registry (#2)** is the best non-AI idea we found. The 2025–26 private-credit blowups (First Brands, Tricolor, the UK's Market Financial Solutions) all trace back to assets pledged twice with no shared record. It's huge, but Setpoint already has the distribution. Our way in would be a strictly neutral, privacy-preserving registry for lenders outside Setpoint's network, or for trade receivables across borders. It uses the same "verifiable records" skills as Factstone, so it's worth watching.
+- **Behavioral anti-cheat (#3)** is where we have the most unfair advantage. The input analysis behind our earlier project, FitSuite (flick detection and mouse-motion analysis), is how you catch computer-vision aimbots that kernel anti-cheat can't see. The market is smaller, maybe a $1–3B ceiling. But telling human input from machine input is a capability Factstone could use later.
 
 ## Sources
 

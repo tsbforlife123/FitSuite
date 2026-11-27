@@ -50,11 +50,11 @@ We charge about **$20 per million** on the Team plan, so usage earns an 85–95%
 | Enterprise field sales | Enterprise | Under 18 months |
 
 - **Net revenue retention above 130%**: existing customers record more each year as agents spread inside them.
-- **3–5% of active free organizations upgrade each year.** That should rise as the Console brings in buyers who *require* Amberbox.
+- **3–5% of active free organizations upgrade each year.** That should rise as the Console brings in buyers who *require* Factstone.
 
 ## The metrics we steer by
 
-**North star: sealed actions per month.** It measures how much of the world's autonomous activity runs through Amberbox.
+**North star: sealed actions per month.** It measures how much of the world's autonomous activity runs through Factstone.
 
 **Network health: relying parties who verified evidence in the last 30 days.** It measures whether the record is becoming *evidence* other people rely on. That is our real moat.
 

@@ -65,7 +65,7 @@ We're two founders, and at least one of us writes code. Split the jobs on day on
 |---|---|
 | Transparency-log and cryptography expert (from the Certificate Transparency, Sigstore or SCITT communities) | Get the core right, and earn credibility with security buyers |
 | Insurance underwriting leader (cyber or AI) | Design data that insurers will actually use |
-| Regulatory lawyer (EU AI Act, FINRA and SEC recordkeeping) | Shape the compliance packs and the story of Amberbox as evidence |
+| Regulatory lawyer (EU AI Act, FINRA and SEC recordkeeping) | Shape the compliance packs and the story of Factstone as evidence |
 | Sales and marketing leader who scaled a developer-first security or compliance company | Avoid the classic mistakes of enterprise sales |
 
 Typical terms are 0.1–0.5% each, vesting over two years, on a standard advisor agreement such as the FAST template.

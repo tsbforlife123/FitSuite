@@ -7,10 +7,10 @@ We're not first, and that's fine: Akamai came before Cloudflare, and SourceForge
 | Category | Examples | What they're good at | Why they don't own *evidence* | How we relate |
 |---|---|---|---|---|
 | **Early evidence startups and open source** | Action State (EvidenceBook, Countersign), Traceseal, CertNode, TraceAgent, Agnys, Weilliptic Receipts, Zerker Labs (SRI spinout), WitnessKit, Agent-Aegis; open specs like Agent Receipts | Signing and hash-chaining agent actions; transparency logs | Tiny, little distribution, no relying-party network; mostly building blocks | Out-execute them. Use the same open standards, so we're the easiest to integrate |
-| **AI observability** | Datadog, Dynatrace (with Arize), Splunk/Cisco (with Galileo), ClickHouse (with Langfuse), Braintrust, LangSmith | Debugging, testing, dashboards | Built for the operator's engineers: sampled, short retention, editable. A counterparty can't rely on it | Integrate through OpenTelemetry: "debug in your observability tool, prove it with Amberbox" |
+| **AI observability** | Datadog, Dynatrace (with Arize), Splunk/Cisco (with Galileo), ClickHouse (with Langfuse), Braintrust, LangSmith | Debugging, testing, dashboards | Built for the operator's engineers: sampled, short retention, editable. A counterparty can't rely on it | Integrate through OpenTelemetry: "debug in your observability tool, prove it with Factstone" |
 | **Agent control planes and governance** | Microsoft Agent 365, ServiceNow AI Control Tower, Okta and Entra agent identity, Credo AI, IBM watsonx.governance | Inventories, identity, access policy | Record who was *allowed* to connect, not a verifiable record of what *happened*. Tied to one platform, not neutral | Seal their policy decisions as evidence. Be the neutral record they point to |
 | **Compliance archiving** | Smarsh, Global Relay, Theta Lake | Regulated recordkeeping, surveillance, eDiscovery | Capture chat products through vendor compliance APIs, not the tool calls of agents companies build themselves. Not built for developers, and outsiders can't verify them | Partner: export records into them for regulated customers. Possible acquirer later |
-| **Compliance automation** | Vanta, Drata | SOC 2 and ISO programs, trust centers | Prove *policies and settings*, not what actually ran | Integrate: Amberbox satisfies their AI controls. Sell together |
+| **Compliance automation** | Vanta, Drata | SOC 2 and ISO programs, trust centers | Prove *policies and settings*, not what actually ran | Integrate: Factstone satisfies their AI controls. Sell together |
 | **Agent runtime security** | Certiv; Lakera (Check Point), Prompt Security (SentinelOne), Protect AI (Palo Alto Networks) | Blocking bad actions | They prevent, they don't prove. Security vendors aren't neutral evidence | Complementary: we seal their block/allow decisions |
 | **AI insurance and standards** | AIUC (AIUC-1), Armilla, Testudo, Munich Re aiSure | Underwriting, certification | Need behavior and loss data they can trust | Partners first. Maybe our own insurance program later |
 | **Clouds and model providers** | AWS, Google Cloud, Azure; model providers' enterprise compliance APIs | Built-in logs inside their own platform | One platform each, and a party to any dispute | Pull them in as sources. Neutrality is what we sell |
@@ -41,7 +41,7 @@ We're not first, and that's fine: Akamai came before Cloudflare, and SourceForge
    - SOC 2 Type II, ISO 27001 and ISO 42001.
    - Attestations for regulated recordkeeping.
    - Evidence that audits, arbitrators and courts have accepted.
-5. **The relying-party network** (year 2 on): buyers, insurers, auditors and payment players who *expect* Amberbox records. This is the real moat.
+5. **The relying-party network** (year 2 on): buyers, insurers, auditors and payment players who *expect* Factstone records. This is the real moat.
 6. **Data** (year 3 on): the largest anonymized, aggregate dataset of what autonomous machines actually do and how they fail. It feeds underwriting and benchmarks.
 
 ## Our honest weaknesses

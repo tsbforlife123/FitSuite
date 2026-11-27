@@ -1,12 +1,12 @@
-# Amberbox
+# Factstone
 
 **The black box for autonomous machines.**
 
 Every airliner carries a flight recorder. When something goes wrong, nobody has to take the airline's word for what happened: the box says. AI agents, robots, drones and self-driving vehicles have started taking real actions in the world (moving money, changing records, talking to customers, driving down streets), and none of them carries one.
 
-Amberbox records every action an autonomous machine takes: what it was asked, what it was allowed to do, what it saw, what it decided and what it did. It seals that record into **tamper-evident evidence that anyone can verify without trusting us or the machine's owner**: the customer, the counterparty, the insurer, the auditor, the court.
+Factstone records every action an autonomous machine takes: what it was asked, what it was allowed to do, what it saw, what it decided and what it did. It seals that record into **tamper-evident evidence that anyone can verify without trusting us or the machine's owner**: the customer, the counterparty, the insurer, the auditor, the court.
 
-We start with AI agents, the fastest-growing kind of autonomous machine and the one with the most urgent pain. Then we expand to physical machines. The goal: **every autonomous machine ships with an Amberbox, and every buyer, insurer and regulator knows how to read one.**
+We start with AI agents, the fastest-growing kind of autonomous machine and the one with the most urgent pain. Then we expand to physical machines. The goal: **every autonomous machine keeps its record on Factstone, and every buyer, insurer and regulator knows how to read it.**
 
 > Status: pre-product · two founders · plan written November 2026
 

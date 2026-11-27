@@ -1,6 +1,6 @@
 # Executive summary
 
-**Amberbox is the black box for autonomous machines.** It's a neutral, tamper-evident record of everything an AI agent (and later a robot, drone or vehicle) does, which customers, insurers, auditors and courts can verify without trusting the machine's owner.
+**Factstone is the black box for autonomous machines.** It's a neutral, tamper-evident record of everything an AI agent (and later a robot, drone or vehicle) does, which customers, insurers, auditors and courts can verify without trusting the machine's owner.
 
 ## The problem
 
@@ -27,7 +27,7 @@ Privacy is built in. Payloads are encrypted with keys the customer holds, and a 
 ## Why we win
 
 - **Value for one customer first.** Our first buyer is an AI vendor trying to pass enterprise security reviews. Their customer is the relying party, so one shows up with every sale. Vanta used this playbook for SOC 2 and passed $300M ARR in April 2026.
-- **Then a network.** Every shared evidence link brings a relying party into the free Console. The more buyers, insurers and auditors accept Amberbox records, the more vendors need them.
+- **Then a network.** Every shared evidence link brings a relying party into the free Console. The more buyers, insurers and auditors accept Factstone records, the more vendors need them.
 - **Neutral by design.** We don't sell models, clouds, agents or debugging tools. Observability tools and control planes belong to the operator. Evidence has to come from a third party.
 - **Open standards, our implementation.** We build on IETF SCITT/COSE receipts and OpenTelemetry, and open-source the SDKs and verifier. The open format becomes the default, and we're the best place to run it. Chainguard grew up around Sigstore the same way.
 
@@ -47,7 +47,7 @@ Usage-based SaaS with a generous free tier: Free → Team ($99/mo) → Business 
 
 - Dispute-evidence packs for agent purchases.
 - Risk data for insurers.
-- Possibly our own insurance program (*Amberbox Cover*).
+- Possibly our own insurance program (*Factstone Cover*).
 
 Storage and signing cost about $1–3 per million actions per year, and we charge about $20. Target gross margin is 65% in 2027, rising to 78%.
 

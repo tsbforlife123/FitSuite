@@ -7,7 +7,7 @@ A checklist for the first month and the first year. This isn't legal or tax advi
 - [ ] **Incorporate a Delaware C-corporation,** the standard for venture-backed startups. Use Stripe Atlas, Clerky or a startup law firm.
 - [ ] **Founder stock:** buy it at a tiny price, with **4-year vesting and a 1-year cliff**. Consider "double-trigger acceleration," which speeds up vesting if the company is sold and you're let go.
 - [ ] **83(b) elections:** each founder files with the IRS **within 30 days** of receiving restricted stock. Missing this can cost a fortune in taxes later. Keep proof that you filed.
-- [ ] **IP assignment:** each founder signs an agreement assigning all Amberbox work to the company, including anything written before incorporating.
+- [ ] **IP assignment:** each founder signs an agreement assigning all Factstone work to the company, including anything written before incorporating.
 - [ ] **Paperwork:** get an Employer Identification Number (EIN), register in the state where you work, and get a registered agent.
 - [ ] **Bank account** at a startup-friendly bank, plus a company card. Never mix personal and company money.
 - [ ] **Cap table** in a cap-table tool from day one. Use YC's standard **post-money SAFE** for early checks.
@@ -15,9 +15,9 @@ A checklist for the first month and the first year. This isn't legal or tax advi
 
 ## Weeks 1–4: name and presence
 
-- [ ] **Domains:** check and buy the best available (for example amberbox.ai, amberbox.dev or getamberbox.com). Point them at a simple landing page with a waitlist.
-- [ ] **Trademark:** search the USPTO database for "AMBERBOX" in the software classes (9 and 42). If it's clear, file an intent-to-use application. Consider an EU filing (EUIPO) before launching there.
-- [ ] **Accounts:** a GitHub organization, plus X, LinkedIn, Bluesky and YouTube (for demos).
+- [ ] **Domains:** check and buy the best available (for example factstone.ai, factstone.dev or getfactstone.com). Point them at a simple landing page with a waitlist.
+- [ ] **Trademark:** search the USPTO database for "FACTSTONE" in the software classes (9 and 42). If it's clear, file an intent-to-use application. Consider an EU filing (EUIPO) before launching there.
+- [ ] **Accounts:** claim the `factstone` GitHub organization now (it was free on 27 Nov 2026), plus X, LinkedIn, Bluesky and YouTube (for demos).
 - [ ] **Email and documents:** a company workspace. This repository is where plans live.
 
 ## Months 1–3: product and legal basics

@@ -8,8 +8,8 @@ Each phase ends with a **gate**: things that must be true before we spend money 
 | **1. Default for AI vendors** | Mar – Dec 2027 | Become the standard black box for AI startups | MCP gateway, Replay, customer portal, Team and Business plans, EU AI Act pack, SOC 2 Type I | $600K ARR · 45 paying · seed raised |
 | **2. The network** | 2028 | Buyers, auditors and insurers rely on our records | Console, procurement clause, Verification API, Enterprise plan (write-once retention, legal hold, eDiscovery), SOC 2 Type II | $4M ARR · 60 relying parties · first lower-premium program with an insurer live |
 | **3. Receipts and disputes** | 2029 | Become the evidence *between* companies | Receipts between companies, dispute packs for agent purchases (AP2, Verifiable Intent and card-network integrations), benchmarks | $14M ARR · 400 relying parties · Series A |
-| **4. Physical machines** | 2030 | Extend the black box to robots, drones and vehicles | Amberbox for Robots (ROS 2, hardware-rooted signing), fleet pilots, Score; decide on *Cover* (our own insurance program) | $38M ARR · first robot maker in production · Series B |
-| **5. The standard** | 2031 – 2036 | The trust layer of the machine economy | A certification mark ("Amberbox-recorded"), ratings, insurance at scale, regulators worldwide accepting our records | $85M ARR (2031), on a path to $1B |
+| **4. Physical machines** | 2030 | Extend the black box to robots, drones and vehicles | Factstone for Robots (ROS 2, hardware-rooted signing), fleet pilots, Score; decide on *Cover* (our own insurance program) | $38M ARR · first robot maker in production · Series B |
+| **5. The standard** | 2031 – 2036 | The trust layer of the machine economy | A certification mark ("Factstone-recorded"), ratings, insurance at scale, regulators worldwide accepting our records | $85M ARR (2031), on a path to $1B |
 
 ## 2027, quarter by quarter
 
@@ -38,12 +38,12 @@ Each phase ends with a **gate**: things that must be true before we spend money 
 
 - **2028:** Enterprise plan generally available; SOC 2 Type II and ISO 27001; Verification API; a lower-premium program with an insurer; the first regulated financial-services customers; US and EU data regions; 28 people.
 - **2029:** Receipts generally available; dispute packs with a chargeback or payments partner; risk benchmarks; robot pilots with 2–3 manufacturers; Series A; 70 people.
-- **2030:** Amberbox for Robots generally available; drone and vehicle pilots; Score; a decision on *Cover* (partner programs, or our own insurance agency); Series B; 150 people.
-- **2031:** "Amberbox-recorded" shows up in procurement checklists, insurance applications and regulator guidance; 280 people; $85M ARR.
+- **2030:** Factstone for Robots generally available; drone and vehicle pilots; Score; a decision on *Cover* (partner programs, or our own insurance agency); Series B; 150 people.
+- **2031:** "Factstone-recorded" shows up in procurement checklists, insurance applications and regulator guidance; 280 people; $85M ARR.
 
 ## Ten years out (2036)
 
-- Most business AI agents, and a large share of commercial robots, record to Amberbox or to the open format we lead.
-- Insurers price the risk of autonomous machines with Amberbox data, and some coverage requires it.
+- Most business AI agents, and a large share of commercial robots, record to Factstone or to the open format we lead.
+- Insurers price the risk of autonomous machines with Factstone data, and some coverage requires it.
 - Disputes about what a machine did get settled in minutes by verifying a bundle, not in months of arguing over logs.
-- Amberbox is a public company, or on the way there, with over $1B in annual revenue.
+- Factstone is a public company, or on the way there, with over $1B in annual revenue.

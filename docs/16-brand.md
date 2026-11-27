@@ -1,19 +1,22 @@
 # Brand
 
-## The name: Amberbox
+## The name: Factstone
 
-- **Amber** preserves things exactly as they were. Insects trapped in amber tens of millions of years ago still have every hair intact. That's what we do to a moment in a machine's life.
-- **Box,** as in black box. Real flight recorders aren't black. They're painted bright orange so investigators can find them after a crash. So ours is amber.
-- It's short, easy to say in any language, and works as a verb: "Is that agent Amberboxed?"
+- **Fact:** what actually happened. Not what the operator says happened, and not what the agent claims. The fact.
+- **Stone:** as in *set in stone*. For thousands of years, the records people most needed to trust were carved into stone, from Hammurabi's laws to boundary markers, so nobody could quietly change them. We do the same thing with math.
+- **Our stance, in one line:** we don't take sides, we keep the facts.
+
+It's short, easy to say in any language, and it says what we do. It's a two-part name, the way Cloudflare and GitHub are.
 
 ## Taglines
 
 | Use | Line |
 |---|---|
 | Primary | **The black box for autonomous machines.** |
+| Short | **Every action, set in stone.** |
 | Developers | **Prove what your agent did.** |
 | Buyers and insurers | **Make autonomy insurable.** |
-| Short | **Every action, preserved.** |
+| Our stance | **We don't take sides. We keep the facts.** |
 
 ## Voice
 
@@ -24,40 +27,61 @@ We sound like a good accident investigator: calm, precise, evidence first.
 - **No hype, no fear.** We don't scare people about AI. We make it accountable.
 - **Accurate.** Say *tamper-evident*, not "tamper-proof." Say *verifiable*, not "unhackable."
 
-**Words we use:** record, seal, verify, evidence, receipt, relying party, preserved.
+**Words we use:** record, seal, verify, evidence, receipt, relying party, set in stone.
 **Words we avoid:** blockchain, "AI-powered," "100% secure," "tamper-proof," "revolutionary."
 
 ## Look
 
 | Token | Value | Use |
 |---|---|---|
-| Amber | `#F2A30F` | Brand mark, main buttons, highlights |
-| Graphite | `#121417` | Dark backgrounds, text on light |
-| Bone | `#F6F2EA` | Light backgrounds |
+| Granite | `#16181B` | Dark backgrounds, text on light |
+| Limestone | `#F4F1EA` | Light backgrounds |
+| Slate | `#2B3036` | Secondary surfaces, borders on dark |
+| Recorder orange | `#F26B1D` | Brand accent, main buttons. Real flight recorders are painted this kind of orange so investigators can find them after a crash |
 | Verified green | `#2FBF71` | Successful verification only |
 | Alert red | `#E5484D` | Failed verification, tampering detected |
 
 - **Type:** Inter for the interface and text; IBM Plex Mono for hashes, events and code. Both are free and open-source.
-- **Logo direction:** a rounded square (the box) with a thin horizontal trace line and one small dot frozen in it: a single moment, preserved.
+- **Logo direction:** a stone tablet (a rounded, very slightly irregular rectangle) with one engraved horizontal line and a small orange dot on it. It shows a single moment, set in stone.
 - **Signature moment:** the green check, and the red "tamper detected," in the verifier and the Console. Make both impossible to miss.
 
 ## Product names
 
-Amberbox **Recorder** · **Ledger** · **Replay** · **Receipts** · **Console** · **Comply** · **Score** · **Cover** · **Amberbox for Robots**
+Factstone **Recorder** · **Ledger** · **Replay** · **Receipts** · **Console** · **Comply** · **Score** · **Cover** · **Factstone for Robots**
 
-Evidence bundles use the file extension **`.abx`**. The command-line tool is **`amberbox`**.
+Evidence bundles use the file extension **`.fact`**. The command-line tool is **`factstone`**.
+
+## Name availability (checked 27 November 2026)
+
+| Where | Status |
+|---|---|
+| Companies, apps and brands (web search) | None found using "Factstone" |
+| GitHub username or organization `factstone` | Free |
+| GitHub repositories named "factstone" | None |
+| Package name `factstone` on PyPI, npm and crates.io | Free |
+| Domains (factstone.com, .ai, .dev) | Not checked yet. Check before buying |
+| US trademark (USPTO, classes 9 and 42) | Not checked yet. Search before filing |
 
 ## Names we considered
 
 | Name | Why not |
 |---|---|
-| Thoth (the Egyptian god of records) | Great story, but hard to pronounce |
-| Acta (Latin for "things done") | Several small apps already use it |
-| Countersign | Already a product name at a direct competitor |
-| Stele, Proofline, Muninn, Witness | Already used by companies in or near this space |
+| Amberbox | Taken: AmberBox Gunshot Detection (YC W16, amberbox.com) is a security company. Too close |
+| Proofstone | Another project already has the `proofstone` GitHub organization and proofstone.dev |
+| Sworn | SWORN.ai already exists (AI for first responders) |
+| Avow | Avowex already calls itself "the trust layer for AI agents" |
+| Proofbox | Already a proof-of-existence product for intellectual property |
+| Veracord | One letter away from Veracode, a large security company |
+| Deedbox, Deedstone | Free, but "deed" reads as real-estate paperwork |
+| Hashbox | Free, but to people who don't code, "hash" sounds like drugs |
+| Sealstone, Verastone, Keepstone, Vouchstone, Truthstone | GitHub usernames already taken |
+| Thoth, Acta, Countersign, Stele, Proofline, Muninn, Witness | Hard to pronounce, or already used in or near this space |
 
-## To do
+## To do (this week)
 
-- [ ] Check domains and trademarks ([setup](15-company-setup.md)).
+- [ ] Claim the `factstone` GitHub organization (free, takes a minute).
+- [ ] Check and buy the best domain available: factstone.com, factstone.ai, factstone.dev or getfactstone.com.
+- [ ] Search the USPTO database for "FACTSTONE" in classes 9 and 42, then file an intent-to-use application ([setup](15-company-setup.md)).
+- [ ] When the SDK ships, publish real (small) first releases on PyPI and npm to hold the package names.
 - [ ] Commission a logo based on the direction above.
 - [ ] Landing page: the tagline, the tamper demo video, a waitlist, and a link to the open-source repo.

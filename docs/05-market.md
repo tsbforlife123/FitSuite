@@ -34,7 +34,7 @@ These are assumptions to test, not facts. The point is that several separate kin
 | **Credit bureaus** | The neutral record that every lender relies on | Each one makes billions a year |
 | **Smarsh, Global Relay** | Required recordkeeping for regulated communications | Large private companies; very sticky, because records are kept for 7+ years |
 
-Amberbox combines three of these patterns:
+Factstone combines three of these patterns:
 - **Axon's:** be the system of record for evidence.
 - **Vanta's:** proof that unblocks sales.
 - **Cloudflare's:** a free tier, then a network.
